@@ -1,0 +1,27 @@
+# 环境变量与密钥
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# 前端依赖与产物
+node_modules/
+dist/
+dist-ssr/
+
+# IDE
+.idea/
+.openidea/
+.vscode/
+
+# 本地临时产物
+.screenshots/
+*.log
+.DS_Store
